@@ -6,7 +6,7 @@
 
 ### About & Contact
 
-I explore software development, security, and game dev on Roblox. Feel free to reach out!
+I explore software development, security. And also game dev on Roblox. Feel free to reach out!
 
 <p align="left">
   <a href="mailto:atolenatsu@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email" /></a>
